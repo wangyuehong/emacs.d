@@ -80,8 +80,7 @@
   :custom
   (completion-styles '(orderless basic))
   (completion-category-overrides '((file (styles basic partial-completion))
-                                    (eglot-capf (styles orderless))))
-  (orderless-component-separator #'orderless-escapable-split-on-space))
+                                    (eglot-capf (styles orderless)))))
 
 (use-package vertico
   :defines (vertico-map)
